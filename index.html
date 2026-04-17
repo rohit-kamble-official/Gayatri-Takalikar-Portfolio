@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gayatri Takalikar — Web Developer & SQL Enthusiast</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-glow" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">GT<span class="accent">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#timeline">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+      <li><a href="#timeline" class="mobile-link">Journey</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hey there 👋 Welcome to my world</p>
+      <h1 class="hero-name">Gayatri<br/><span class="hero-name-alt">Takalikar</span></h1>
+      <div class="hero-title-wrap">
+        <span class="hero-title-static">I'm a </span>
+        <span class="hero-typed" id="typedText"></span>
+        <span class="hero-cursor-blink">|</span>
+      </div>
+      <p class="hero-sub">Building beautiful interfaces & elegant databases — one line at a time 🚀</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="btn btn-ghost">Contact Me <i class="fa-solid fa-paper-plane"></i></a>
+      </div>
+    </div>
+    <div class="hero-3d">
+      <div class="blob-wrap">
+        <div class="blob-ring ring-1"></div>
+        <div class="blob-ring ring-2"></div>
+        <div class="blob-ring ring-3"></div>
+        <div class="blob-core">
+          <div class="blob-inner">
+            <span class="blob-icon">🚀</span>
+          </div>
+        </div>
+        <div class="orbit-dot dot-1"></div>
+        <div class="orbit-dot dot-2"></div>
+        <div class="orbit-dot dot-3"></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who am I?</span>
+        <h2 class="section-title">A Bit About <span class="glow-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <div class="about-avatar">
+            <div class="avatar-blob">
+              <div class="avatar-emoji">👩‍💻</div>
+            </div>
+            <div class="status-badge">
+              <span class="status-dot"></span> Available for Opportunities
+            </div>
+          </div>
+          <div class="about-fun-card glass-card reveal">
+            <p class="fun-label">🎯 My Coding Mood Today</p>
+            <div class="mood-display" id="moodDisplay">
+              <span class="mood-emoji" id="moodEmoji">☕</span>
+              <span class="mood-text" id="moodText">Caffeinated & Coding</span>
+            </div>
+            <button class="mood-btn" id="moodBtn">Roll Mood 🎲</button>
+          </div>
+        </div>
+        <div class="about-right">
+          <p class="about-intro reveal">
+            I'm <strong>Gayatri Takalikar</strong>, a passionate Web Developer & SQL Enthusiast currently pursuing my B.E. in Computer Engineering. I love crafting clean, responsive interfaces and designing data architectures that make products smarter.
+          </p>
+          <p class="about-body reveal">
+            When I'm not writing code, you'll find me sketching UI ideas, experimenting with database queries, or obsessing over pixel-perfect designs. I believe great software is equal parts logic and artistry — and I chase that intersection every day.
+          </p>
+          <div class="about-cards">
+            <div class="about-card glass-card reveal">
+              <i class="fa-solid fa-code about-card-icon"></i>
+              <h4>Frontend Dev</h4>
+              <p>HTML · CSS · JavaScript · React</p>
+            </div>
+            <div class="about-card glass-card reveal">
+              <i class="fa-solid fa-database about-card-icon"></i>
+              <h4>SQL Wizard</h4>
+              <p>MySQL · PostgreSQL · Query Optimization</p>
+            </div>
+            <div class="about-card glass-card reveal">
+              <i class="fa-solid fa-palette about-card-icon"></i>
+              <h4>UI/UX Thinker</h4>
+              <p>Figma · Design Systems · Prototyping</p>
+            </div>
+            <div class="about-card glass-card reveal">
+              <i class="fa-solid fa-bolt about-card-icon"></i>
+              <h4>Fast Learner</h4>
+              <p>Always exploring new tech & frameworks</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I know</span>
+        <h2 class="section-title">My <span class="glow-text">Skills</span></h2>
+      </div>
+      <div class="skills-tabs reveal">
+        <button class="skill-tab active" data-tab="frontend">Frontend</button>
+        <button class="skill-tab" data-tab="database">Database</button>
+        <button class="skill-tab" data-tab="tools">Tools</button>
+      </div>
+
+      <div class="skills-panel active" id="tab-frontend">
+        <div class="skill-bars">
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>HTML5</span><span class="skill-pct">95%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="95"></div></div>
+          </div>
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>CSS3 / SCSS</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="90"></div></div>
+          </div>
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>JavaScript (ES6+)</span><span class="skill-pct">85%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="85"></div></div>
+          </div>
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>React.js</span><span class="skill-pct">75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="75"></div></div>
+          </div>
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>Bootstrap / Tailwind</span><span class="skill-pct">88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="88"></div></div>
+          </div>
+        </div>
+        <div class="skill-tags">
+          <span class="stag">HTML5</span><span class="stag">CSS3</span><span class="stag">JavaScript</span>
+          <span class="stag">React</span><span class="stag">Bootstrap</span><span class="stag">Tailwind</span>
+          <span class="stag">Figma</span><span class="stag">Responsive Design</span>
+        </div>
+      </div>
+
+      <div class="skills-panel" id="tab-database">
+        <div class="skill-bars">
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>MySQL</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="90"></div></div>
+          </div>
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>PostgreSQL</span><span class="skill-pct">78%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="78"></div></div>
+          </div>
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>SQL Query Optimization</span><span class="skill-pct">82%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="82"></div></div>
+          </div>
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>Database Design</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="80"></div></div>
+          </div>
+        </div>
+        <div class="skill-tags">
+          <span class="stag">MySQL</span><span class="stag">PostgreSQL</span><span class="stag">ER Diagrams</span>
+          <span class="stag">Normalization</span><span class="stag">Stored Procedures</span><span class="stag">Joins</span>
+        </div>
+      </div>
+
+      <div class="skills-panel" id="tab-tools">
+        <div class="skill-bars">
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>Git & GitHub</span><span class="skill-pct">88%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="88"></div></div>
+          </div>
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>VS Code</span><span class="skill-pct">95%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="95"></div></div>
+          </div>
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>Figma</span><span class="skill-pct">75%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="75"></div></div>
+          </div>
+          <div class="skill-bar-item reveal">
+            <div class="skill-bar-header"><span>Postman</span><span class="skill-pct">70%</span></div>
+            <div class="skill-bar-track"><div class="skill-bar-fill" data-pct="70"></div></div>
+          </div>
+        </div>
+        <div class="skill-tags">
+          <span class="stag">Git</span><span class="stag">GitHub</span><span class="stag">VS Code</span>
+          <span class="stag">Figma</span><span class="stag">Postman</span><span class="stag">Linux</span>
+          <span class="stag">npm</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">My <span class="glow-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card tilt-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-num">01</span>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">E-Commerce Platform</h3>
+          <p class="project-desc">A full-featured online store with product listings, cart functionality, user auth, and a sleek responsive UI. Powered by a normalized SQL backend.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-num">02</span>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Student Portal Dashboard</h3>
+          <p class="project-desc">An interactive academic dashboard featuring attendance tracking, grade analytics, and real-time notifications — built with data-driven design in mind.</p>
+          <div class="project-tech">
+            <span>React</span><span>CSS3</span><span>PostgreSQL</span><span>REST API</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-num">03</span>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">SQL Query Analyzer</h3>
+          <p class="project-desc">A tool to write, test, and analyze SQL queries with live performance metrics, query plan visualization, and smart optimization suggestions.</p>
+          <div class="project-tech">
+            <span>JavaScript</span><span>MySQL</span><span>Node.js</span><span>Chart.js</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-num">04</span>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Weather App UI</h3>
+          <p class="project-desc">A gorgeous weather dashboard with animated weather icons, 7-day forecasts, and location-aware API integration — all wrapped in a pixel-perfect glassmorphism UI.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>OpenWeather API</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-num">05</span>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-desc">You're looking at it! 🎉 A futuristic, dark-themed personal portfolio with 3D elements, smooth animations, and interactive sections — built from scratch.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>Vanilla JS</span><span>Canvas API</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card tilt-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-num">06</span>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Task Management App</h3>
+          <p class="project-desc">A full CRUD task manager with drag-and-drop, priority labeling, deadline reminders, and persistent storage — productivity made beautiful.</p>
+          <div class="project-tech">
+            <span>React</span><span>localStorage</span><span>CSS Animations</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALLERY ── -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Visual Work</span>
+        <h2 class="section-title">Image <span class="glow-text">Gallery</span></h2>
+      </div>
+      <div class="gallery-filters reveal">
+        <button class="gfilter active" data-filter="all">All</button>
+        <button class="gfilter" data-filter="ui">UI Design</button>
+        <button class="gfilter" data-filter="code">Code</button>
+        <button class="gfilter" data-filter="project">Projects</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item reveal" data-cat="ui" data-src="https://images.unsplash.com/photo-1561736778-92e52a7769ef?w=800" data-title="Dashboard UI Design">
+          <img src="https://images.unsplash.com/photo-1561736778-92e52a7769ef?w=400" alt="Dashboard UI" loading="lazy"/>
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="code" data-src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800" data-title="Clean Code Session">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400" alt="Code" loading="lazy"/>
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="project" data-src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800" data-title="Mobile Project">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400" alt="Mobile" loading="lazy"/>
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="ui" data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800" data-title="Design System">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400" alt="Design System" loading="lazy"/>
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="code" data-src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=800" data-title="Database Schema">
+          <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=400" alt="Database" loading="lazy"/>
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+        <div class="gallery-item reveal" data-cat="project" data-src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800" data-title="Web Project Showcase">
+          <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400" alt="Web Project" loading="lazy"/>
+          <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Modal -->
+  <div class="img-modal" id="imgModal">
+    <div class="img-modal-bg" id="imgModalBg"></div>
+    <button class="img-modal-close" id="imgModalClose"><i class="fa-solid fa-xmark"></i></button>
+    <div class="img-modal-content">
+      <img src="" alt="" id="imgModalImg"/>
+      <p class="img-modal-title" id="imgModalTitle"></p>
+    </div>
+  </div>
+
+  <!-- ── TIMELINE ── -->
+  <section class="section timeline-section" id="timeline">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Education & <span class="glow-text">Experience</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item left reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="tl-tag">🎓 Education</span>
+            <span class="tl-date">2021 – Present</span>
+            <h3>B.E. Computer Engineering</h3>
+            <p class="tl-place">Shri Ramdeobaba College of Engineering & Management, Nagpur</p>
+            <p class="tl-desc">Pursuing a degree with focus on software development, data structures, databases, and web technologies. Actively involved in college tech fests.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="tl-tag">💼 Internship</span>
+            <span class="tl-date">Summer 2023</span>
+            <h3>Web Development Intern</h3>
+            <p class="tl-place">Tech Startup, Nagpur</p>
+            <p class="tl-desc">Developed responsive UI components, collaborated on a live project, and gained hands-on experience with React and RESTful APIs in a fast-paced agile team.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="tl-tag">🏆 Achievement</span>
+            <span class="tl-date">2023</span>
+            <h3>Hackathon Finalist</h3>
+            <p class="tl-place">National Level Hackathon</p>
+            <p class="tl-desc">Reached the top 10 finalists in a 36-hour hackathon, building a full-stack productivity tool from scratch. Recognized for UI innovation and technical execution.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="tl-tag">📚 Certification</span>
+            <span class="tl-date">2022</span>
+            <h3>Full-Stack Web Development</h3>
+            <p class="tl-place">Coursera / freeCodeCamp</p>
+            <p class="tl-desc">Completed 300+ hours of curriculum covering HTML, CSS, JavaScript, React, Node.js, and database fundamentals. Earned multiple professional certifications.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass-card">
+            <span class="tl-tag">🎓 Education</span>
+            <span class="tl-date">2019 – 2021</span>
+            <h3>Higher Secondary (12th) — Science</h3>
+            <p class="tl-place">Maharashtra State Board</p>
+            <p class="tl-desc">Completed HSC with distinction in Physics, Chemistry, and Mathematics. Developed early passion for computing and logical problem-solving.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Let's connect</span>
+        <h2 class="section-title">Say <span class="glow-text">Hello!</span> 👋</h2>
+        <p class="section-sub">Have a project idea, want to collaborate, or just want to chat? I'd love to hear from you!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <div class="contact-info-item glass-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <span>gayatri.takalikar@email.com</span>
+            </div>
+          </div>
+          <div class="contact-info-item glass-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Location</strong>
+              <span>Nagpur, Maharashtra, India</span>
+            </div>
+          </div>
+          <div class="contact-info-item glass-card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <strong>Status</strong>
+              <span>Open to Internships & Opportunities</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-btn" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" title="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="contact-right reveal">
+          <form class="contact-form glass-card" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nameInput">Your Name</label>
+                <input type="text" id="nameInput" placeholder="Gayatri Takalikar" required />
+              </div>
+              <div class="form-group">
+                <label for="emailInput">Email Address</label>
+                <input type="email" id="emailInput" placeholder="hello@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subjectInput">Subject</label>
+              <input type="text" id="subjectInput" placeholder="Let's build something amazing!" required />
+            </div>
+            <div class="form-group">
+              <label for="msgInput">Message</label>
+              <textarea id="msgInput" rows="5" placeholder="Tell me about your project, idea, or just say hi! 😊" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you soon. 🎉
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-name">Gayatri Takalikar</p>
+        <p class="footer-tag">Built with 💜 & lots of coffee ☕</p>
+        <p class="footer-copy">&copy; 2024 All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
